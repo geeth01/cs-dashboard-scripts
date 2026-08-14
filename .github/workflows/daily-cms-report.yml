@@ -4,7 +4,7 @@ on:
   schedule:
     # Mon–Fri 9:30pm UTC = Tue–Sat 3:00am IST
     # Each run processes the current UTC date (= previous day in IST morning)
-    - cron: '30 21 * * 1-5'
+    # - cron: '30 21 * * 1-5'
   workflow_dispatch:
     inputs:
       date:
